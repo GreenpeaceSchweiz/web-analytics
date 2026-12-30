@@ -11,7 +11,7 @@ LET(
   social_source, ["Facebook", "Instagram", "LinkedIn", "Twitter", "Youtube", "Pinterest", "Meta", "Bluesky"],
 LET (
   // Domain parts of social websites to look for in referrers
-  social_domain, ["facebook", "linkedin", "youtube", "linkedin"],
+  social_domain, ["facebook", "linkedin", "youtube", "linkedin", "instagram"],
   
 LET (
   // AI sources
